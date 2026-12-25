@@ -1,10 +1,10 @@
-<h1 align="center">Open Design：The open-source Claude Design alternative</h1>
+<h1 align="center">Open Design</h1>
 
-> 🔥 **Open Design 0.13.0 —— _Stay in Flow_ 正式发布。** 过去，长时间的设计会话总在每一次中断时断裂——运行丢失了进度，模型选择器让你只能靠猜，导出还得多绕一道弯。0.13.0 让会话持续存活：跨轮次恢复 Codex / OpenCode / Pi / Open Design Cloud 的运行，更快选中合适的模型，并在不离开应用的情况下交付带截图支撑的 PPTX / PDF。[下载 0.13.0](https://github.com/nexu-io/open-design/releases) · [发布说明](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.13.0)
+> **Open Design 0.13.0** 可以接续 Codex、OpenCode、Pi 和 Open Design Cloud 的会话，也支持把含截图的幻灯片导出为 PPTX 或 PDF。 [下载 0.13.0](https://github.com/nexu-io/open-design/releases) · [发布说明](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.13.0)
 >
-> ⚡ **Open Design Cloud——官方模型服务。** 一次充值，即可在 Open Design 里直接使用 GPT、Claude、Gemini 与 DeepSeek：20+ 旗舰模型、零配置、按真实 token 用量计费。[立即体验](https://open-design.ai/cloud/)
+> [Open Design Cloud](https://open-design.ai/cloud/) 提供 GPT、Claude、Gemini 和 DeepSeek，按用量计费。
 >
-> 🏅 **Open Design Fellow 计划正式开放。** 如果你也相信设计应该是开放的，欢迎成为 Open Design Fellow，和核心团队一起打磨产品，让更多人参与并定义设计的未来。详情 → [`MAINTAINERS.md`](../../MAINTAINERS.md) 与 [Discord](https://discord.gg/mHAjSMV6gz)。
+> 了解上游项目的 Fellow 计划，请查看 [`MAINTAINERS.md`](../../MAINTAINERS.md) 与 [Discord](https://discord.gg/mHAjSMV6gz)。
 
 <p align="center">
   <img src="https://repo-assets.open-design.ai/resources/images/hero.png" alt="Open Design hero banner" width="100%" />
@@ -31,18 +31,17 @@
 
 ## 什么是 Open Design
 
-🎨 **本地优先、开源的 Claude Design 替代品。** &nbsp;🖥️ **macOS 与 Windows 原生桌面应用。** &nbsp;⚡ **100+ 功能技能 + 独立渲染模板目录** · ✨ **151 个品牌级设计系统包** · 📦 **277 个开箱即用的插件。** &nbsp;🖼️ 可生成 **Web · 桌面 · 移动端原型**、**实时仪表盘 / 工件**、**演示文稿**、**图片**、**视频**，以及 **HyperFrames** 动态图形。🔒 沙箱 iframe 预览 · HTML / PDF / PPTX / MP4 导出。&nbsp;🤖 **运行于 Claude Code · OpenClaw · Codex · Cursor · OpenCode · Qwen · Copilot · Hermes · Kimi · Antigravity 等 25 个不同的本地 CLI 可执行程序**，或通过 BYOK 接入任何 OpenAI 兼容端点。
+Open Design 可以根据需求说明生成网页原型、仪表盘、演示文稿或视频。桌面版支持 macOS 和 Windows。你可以选用本机的 Codex、OpenCode 等工具，也可以用自己的密钥接入兼容 OpenAI 的服务。生成后先在沙箱中预览，再按项目类型导出 HTML、PDF、PPTX 或 MP4。
 
-Open Design 是这样一种产物：Anthropic 随 Claude Design 推出的 **Agent 原生**循环——发现需求、锁定方向、流式输出工件、评审、交付——不再封闭，而是变成了一个由**功能技能、渲染设计模板、设计系统和插件组成的文件系统**，你笔记本电脑上已有的编码 Agent 就能读取、编写和混搭。你的 CLI 变成设计引擎，你的笔记本变成工作坊，团队的 `DESIGN.md` 变成品牌契约。
+比如，要让网站和演示文稿用同一套字体、配色，可以把规则写进 `DESIGN.md`。Agent 会按需读取这个文件、模板、技能和插件。品牌规范变了，直接修改 `DESIGN.md`。
 
-它也是 **Agent 时代的 Figma 替代品**——不再在画布上推像素，而是用真实 CSS、真实字体、真实组件交付单页工件，直接导出 HTML / PDF / PPTX / MP4——已经由你的设计系统塑形，已经可以在你日常使用的 Agent 中运行。
-
+本仓库从 [nexu-io/open-design](https://github.com/nexu-io/open-design) 派生。要从源码运行，先准备 Node.js 24 和 pnpm 10.33.2，再从仓库根目录按[快速入门](QUICKSTART.zh-CN.md)操作。
 
 ---
 
 ## 产品速览
 
-快速看懂 Open Design 长什么样、能做什么。从 **Home** 发起创作，用 **Automation** 编排重复流程，在 **Design System** 沉淀品牌契约，靠 **Plugin** 与 **集成** 扩展能力；进入任一项目的 **Studio**，同一套设计系统即可流式产出原型、实时工件、HyperFrame、演示文稿与图片。
+在 **Home** 新建项目，打开 **Studio** 预览修改。常用的样式可以保存在 **Design System** 里。重复的操作交给 **Automation**，需要接入其他工具时再添加插件。
 
 ### 核心页面
 

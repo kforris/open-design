@@ -31,12 +31,9 @@
 
 ## Qu'est-ce qu'Open Design
 
-🎨 **L'alternative open source et local-first à Claude Design.** &nbsp;🖥️ **Application de bureau native pour macOS et Windows.** &nbsp;⚡ **Plus de 100 skills fonctionnels + catalogue séparé de modèles de rendu** · ✨ **151 packages de systèmes de design** · 📦 **277 plugins prêts à l'emploi.** &nbsp;🖼️ Génère des **prototypes web · bureau · mobile**, des **tableaux de bord / artefacts en direct**, des **présentations**, des **images**, de la **vidéo**, ainsi que des motion graphics **HyperFrames**. 🔒 Aperçu en iframe sandboxée · export HTML / PDF / PPTX / MP4. &nbsp;🤖 **Fonctionne avec Claude Code · OpenClaw · Codex · Cursor · OpenCode · Qwen · Copilot · Hermes · Kimi · Antigravity et 25 exécutables CLI locaux distincts**, ou tout point de terminaison compatible OpenAI via BYOK.
+Avec Open Design, vous pouvez décrire un projet pour en tirer un prototype, un tableau de bord, une présentation ou une vidéo. Choisissez un agent local comme Codex ou OpenCode, ou connectez un service compatible avec OpenAI avec votre propre clé API.
 
-Open Design transforme cette boucle en un **système de fichiers de skills fonctionnels, de modèles de rendu, de systèmes de design et de plugins** que vos agents peuvent lire, écrire et remixer.
-
-C'est aussi l'**alternative à Figma pour l'ère des agents** — au lieu de déplacer des pixels sur un canevas, il livre des artefacts d'une seule page en CSS réel, en polices réelles, en composants réels, exportés directement en HTML / PDF / PPTX / MP4 — déjà façonnés par votre système de design, déjà exécutables au sein de l'agent que vous utilisez chaque jour.
-
+Indiquez les polices et les couleurs dans `DESIGN.md` pour que l’agent les reprenne sur le site et dans les diapositives. Vérifiez l’aperçu, puis exportez le résultat au format HTML, PDF, PPTX ou MP4 selon le projet.
 
 ---
 
